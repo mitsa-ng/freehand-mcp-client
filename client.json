@@ -1,0 +1,8 @@
+{
+  "client_id": "https://mitsa-ng.github.io/freehand-mcp-client/client.json",
+  "client_name": "Freehand",
+  "redirect_uris": ["http://127.0.0.1:1456/auth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
